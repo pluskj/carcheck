@@ -9,7 +9,8 @@ export const SITE_URL = (
 export type CarType = "sedan" | "compact" | "hybrid" | "ev";
 
 export const CAR_PRICES = [
-  2000, 2500, 3000, 3500, 4000, 4500, 5000, 6000, 7000, 8000, 10000,
+  1000, 1200, 1500, 1800, 2000, 2200, 2500, 2800, 3000, 3200, 3500, 3800,
+  4000, 4200, 4500, 5000, 5500, 6000, 6500, 7000, 8000, 9000, 10000, 12000,
 ] as const;
 
 export interface PopularCar {
@@ -26,14 +27,22 @@ export interface PopularCar {
 export const POPULAR_CARS: PopularCar[] = [
   { slug: "avante", brand: "현대", name: "아반떼 가솔린 1.6", priceManwon: 2400, type: "sedan", typeLabel: "승용", cc: 1598, efficiencyKmL: 15.0 },
   { slug: "sorento-hev", brand: "기아", name: "쏘렌토 하이브리드", priceManwon: 4200, type: "hybrid", typeLabel: "하이브리드", cc: 1598, efficiencyKmL: 15.7 },
+  { slug: "santafe-hev", brand: "현대", name: "싼타페 하이브리드", priceManwon: 4100, type: "hybrid", typeLabel: "하이브리드", cc: 1598, efficiencyKmL: 15.5 },
   { slug: "grandeur", brand: "현대", name: "그랜저 2.5 가솔린", priceManwon: 4300, type: "sedan", typeLabel: "승용", cc: 2497, efficiencyKmL: 11.7 },
   { slug: "carnival", brand: "기아", name: "카니발 하이브리드", priceManwon: 4500, type: "hybrid", typeLabel: "하이브리드", cc: 1598, efficiencyKmL: 14.0 },
   { slug: "sportage", brand: "기아", name: "스포티지 1.6 터보", priceManwon: 3200, type: "sedan", typeLabel: "승용", cc: 1598, efficiencyKmL: 12.5 },
   { slug: "tucson-hev", brand: "현대", name: "투싼 하이브리드", priceManwon: 3700, type: "hybrid", typeLabel: "하이브리드", cc: 1598, efficiencyKmL: 16.2 },
+  { slug: "k5-hev", brand: "기아", name: "기아 K5 하이브리드", priceManwon: 3500, type: "hybrid", typeLabel: "하이브리드", cc: 1999, efficiencyKmL: 19.8 },
+  { slug: "sonata-hev", brand: "현대", name: "쏘나타 디 엣지 하이브리드", priceManwon: 3500, type: "hybrid", typeLabel: "하이브리드", cc: 1999, efficiencyKmL: 19.4 },
   { slug: "ev3", brand: "기아", name: "기아 EV3 (전기차)", priceManwon: 4200, type: "ev", typeLabel: "전기차", cc: 0, efficiencyKmL: 5.4 },
+  { slug: "ioniq5", brand: "현대", name: "현대 아이오닉 5 (전기차)", priceManwon: 5400, type: "ev", typeLabel: "전기차", cc: 0, efficiencyKmL: 5.2 },
   { slug: "model-y", brand: "테슬라", name: "테슬라 모델Y RWD", priceManwon: 5300, type: "ev", typeLabel: "전기차", cc: 0, efficiencyKmL: 5.1 },
+  { slug: "g80", brand: "제네시스", name: "제네시스 G80 2.5T", priceManwon: 6200, type: "sedan", typeLabel: "승용", cc: 2497, efficiencyKmL: 10.6 },
   { slug: "gv80", brand: "제네시스", name: "제네시스 GV80 2.5T", priceManwon: 7500, type: "sedan", typeLabel: "승용", cc: 2497, efficiencyKmL: 9.3 },
+  { slug: "palisade", brand: "현대", name: "현대 팰리세이드 2.5T", priceManwon: 4800, type: "sedan", typeLabel: "승용", cc: 2497, efficiencyKmL: 9.7 },
   { slug: "casper", brand: "현대", name: "캐스퍼 1.0 (경차)", priceManwon: 1700, type: "compact", typeLabel: "경차", cc: 998, efficiencyKmL: 14.3 },
+  { slug: "ray", brand: "기아", name: "기아 레이 1.0 (경차)", priceManwon: 1600, type: "compact", typeLabel: "경차", cc: 998, efficiencyKmL: 12.7 },
+  { slug: "morning", brand: "기아", name: "기아 모닝 1.0 (경차)", priceManwon: 1500, type: "compact", typeLabel: "경차", cc: 998, efficiencyKmL: 15.1 },
 ];
 
 /**
