@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "ko_KR",
     siteName: "자동차체크",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "자동차체크" }],
   },
   verification: {
     google:
